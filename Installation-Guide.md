@@ -4,7 +4,7 @@ TO RUN THE TABLESTUCK BOT, YOU FIRST NEED TO FOLLOW THESE STEPS --<br/>
   When the Node.js installation asks if you want to install tools necessary to compile native modules, please make sure that the box is checked!<br/>
   If you don't do this, you will need to install python and Visual Studio c++ manually.<br/>
 
-2- Create a folder for the bot.<br/>
+2- Create a folder for the bot<br/>
   Download this repository and put it in a folder inside that folder.<br/>
 
 3- Create a text file called auth.json and paste the following into it --<br/>
