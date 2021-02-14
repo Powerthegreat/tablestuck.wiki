@@ -1,4 +1,4 @@
-This repo contains the code for the tablestuck bot.
+This repo contains the code for the tablestuck bot.<br/>
 
-Installation guide
-Frequently asked questions
+[Installation Guide](../Installation-Guide)<br/>
+[Frequently asked questions](../FAQ)
