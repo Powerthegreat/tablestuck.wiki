@@ -20,7 +20,7 @@ TO RUN THE TABLESTUCK BOT, YOU FIRST NEED TO FOLLOW THESE STEPS --<br/>
 
 5- Create an empty folder called "data" in the same folder as auth.json<br/>
 
-6- Once Node.js is installed, open the command terminal on your computer in the bot's folder and type the following --<br/>
+6- Open the command terminal on your computer in the bot's folder and type the following --<br/>
   `npm install discord.js`<br/>
   `npm install enmap`<br/>
   `npm install canvas`<br/>
